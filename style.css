@@ -82,7 +82,6 @@ section p {
     left: 10px;
 }
 
-```css
 /* Navigation */
 
 header {
@@ -363,7 +362,6 @@ nav ul a:hover {
     font-size: 1.02rem;
 }
 
-```css
 /* =====================================
    Professional Technical Skills
 ===================================== */
@@ -612,47 +610,124 @@ nav ul a:hover {
     }
 }
 
-/* Experience Section */
 
-#experience article {
-    padding: 30px;
+/* Education & Experience Sections */
+
+#education,
+#experience {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.timeline {
+    display: grid;
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.timeline-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 25px;
+    padding: 28px;
     background: var(--surface);
+    border: 1px solid var(--border);
     border-left: 4px solid var(--primary);
-    border-radius: 8px;
+    border-radius: 10px;
     box-shadow: var(--shadow);
 }
 
-#experience h3 {
-    font-size: 1.4rem;
-    color: var(--primary-dark);
+.timeline-date {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: .9rem;
 }
 
-#experience h4 {
-    margin: 8px 0;
+.timeline-content h3 {
+    color: var(--text);
+    font-size: 1.15rem;
+    margin-bottom: 8px;
 }
 
-#experience article p {
-    margin-top: 12px;
+.timeline-institution {
+    color: var(--muted);
+    margin-bottom: 12px;
 }
 
-/* Contact Section */
-
-#contact {
-    text-align: center;
+.timeline-result {
+    display: inline-block;
+    padding: 6px 13px;
     background: var(--secondary-bg);
-    max-width: none;
+    color: var(--primary-dark);
+    border-radius: 5px;
+    font-weight: 700;
 }
 
-#contact p {
-    margin: 15px auto;
+.experience-card {
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
 }
 
-#contact a {
-    font-weight: bold;
+.experience-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 22px;
 }
 
-#contact a:hover {
-    text-decoration: underline;
+.experience-top h3 {
+    font-size: 1.4rem;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.experience-company {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.experience-date {
+    color: var(--muted);
+    font-size: .9rem;
+    white-space: nowrap;
+}
+
+.experience-description {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.experience-highlights {
+    padding-left: 22px;
+    color: var(--muted);
+}
+
+.experience-highlights li {
+    padding: 6px 0;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .timeline-card {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 22px;
+    }
+
+    .experience-card {
+        padding: 23px;
+    }
+
+    .experience-top {
+        flex-direction: column;
+        gap: 10px;
+    }
 }
 
 /* Footer */

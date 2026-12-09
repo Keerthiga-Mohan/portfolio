@@ -1,118 +1,326 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Keerthiga M - Full Stack Developer Portfolio">
+
+    <meta name="description" content="Keerthiga M - Full Stack Developer specializing in Python, Django, Django REST Framework, MySQL and responsive web development.">
+
+    <meta name="author" content="Keerthiga M">
+    <meta name="theme-color" content="#f7f6f0">
+
     <title>Keerthiga M | Full Stack Developer</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Navigation -->
     <header>
-        <h1>Hi, I'm Keerthiga M</h1>
-        <h2>Full Stack Developer</h2>
+        <nav aria-label="Main Navigation">
+            <a href="#home" aria-label="Keerthiga M Home">
+                Keerthiga M
+            </a>
 
-        <p>
-            I build dynamic, responsive and database-driven
-            web applications using Python, Django and MySQL.
-        </p>
-
-        <a href="#projects">View My Projects</a>
-        <a href="#contact">Contact Me</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p> I am a Computer Science postgraduate with a strong foundation in software development, programming, and full stack technologies.</p>
-            <p>I have nearly 4 years of professional experience at CSC Computer Education, where I gained experience in technical training, programming, practical sessions, student project guidance, and academic administration.</p
- <p>Technical Skills:
-- Programming: C, C++, Java, Python
-- Frontend: HTML5, CSS3, JavaScript, React.js, Bootstrap
-- Backend: Python, Django, Java, Spring Boot
-- Databases: MySQL, MongoDB
-- Data Analysis: NumPy, Pandas, Matplotlib
-- Tools: MS Office, Advanced Excel</p>
- <p>I am interested in Software Development, Full Stack Development, Python Development, Web Development, Software Engineering, and IT-related opportunities.</p>
- <p>I am a quick learner, adaptable, and passionate about learning new technologies and solving technical problems.</p>
- <p>Currently, I am open to full-time opportunities in IT and Software Development, including On-site and Remote roles.</p>
-        </section>
+    <main id="main-content">
 
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <p>HTML5 | CSS3 | JavaScript | Bootstrap</p>
-            <p>Python | Django | Django REST Framework</p>
-            <p> C | C++ | Java | React </p>
-            <p> MYSQL | MongoDB </p>
+        <!-- Hero Section -->
+        <section id="home" aria-labelledby="hero-title">
 
-            <p> Git | GitHub | VS Code</p>
-        </section>
+            <p>HELLO, WELCOME TO MY PORTFOLIO</p>
 
-        <section id="projects">
-            <h2>Featured Project</h2>
-            <h3>CSC Computer Education Vaniyambadi – Dynamic Website & Custom Admin Dashboard</h3>
+            <h1 id="hero-title">
+                Hi, I'm Keerthiga M
+            </h1>
+
+            <h2>Full Stack Developer</h2>
+
             <p>
-                Dynamic institute website with a custom admin
-                dashboard, course management, gallery management
-                and student enquiry management.
+                I develop dynamic, responsive and database-driven
+                web applications using Python, Django, Django REST
+                Framework and MySQL.
             </p>
-            <p>Key Features:
-* Developed responsive public website pages including Home, About, Courses, Gallery, Contact, and Enquiry.
-* Built a custom admin dashboard with secure login.
-* Implemented Course and Gallery CRUD operations.
-* Developed enquiry management with search, date filters, status tracking, Excel export, and charts.
-* Implemented Institute Details and Social Links management.
-* Developed REST APIs using Django REST Framework.
-* Implemented anonymous enquiry rate limiting for improved API security.
-Technologies Used:
-Python, Django, Django REST Framework, MySQL, HTML5, CSS3, JavaScript, Bootstrap, Git, and GitHub.
-This project demonstrates my practical experience in full-stack web development, database integration, REST API development, admin dashboard development, and application security.</p>
-            <a href="https://github.com/Keerthiga-Mohan/CSC_Computer_Education_Vaniyambadi_Website"
-               target="_blank">
-                View Project on GitHub
-            </a>
+
+            <a href="#projects">Explore My Projects</a>
+
+            <a href="#contact">Get In Touch</a>
+
+            <!-- Profile photo will be added here -->
+
         </section>
 
-        <section id="education">
-            <h2>Education</h2>
-            <p>M.Sc Computer Science – 91%</p>
-            <p>B.Sc Computer Science – 80%</p>
+        <!-- About Section -->
+        <section id="about" aria-labelledby="about-title">
+
+            <h2 id="about-title">About Me</h2>
+
+            <p>
+                I am a Computer Science postgraduate with a strong
+                foundation in software development, programming
+                and full stack web technologies.
+            </p>
+
+            <p>
+                I have professional experience at CSC Computer
+                Education, where I worked in the IT and computer
+                education environment and developed practical
+                technical knowledge.
+            </p>
+
+            <p>
+                My technical interests include Python development,
+                Django application development, REST API development,
+                database integration and responsive web design.
+            </p>
+
+            <p>
+                I enjoy solving technical problems, developing
+                practical applications and continuously improving
+                my software development skills.
+            </p>
+
+            <p>
+                I am currently open to Full Stack Developer,
+                Python Developer and Web Developer opportunities,
+                including on-site and remote positions.
+            </p>
+
         </section>
 
-        <section id="experience">
-            <h2>Professional Experience</h2>
-            <p>CSC Computer Education</p>
-            <p>24 August 2022 – 31 May 2026</p>
-            <p> - Trained 60+ students across 15 batches in Full Stack Development.
-- Delivered programming concepts through theoretical and hands-on practical sessions.
-- Guided students in programming exercises and practical development activities.
-- Worked with technologies including C, C++, Java, Python, HTML, CSS, JavaScript, and databases.
-- Managed student records, assignments, examinations, and academic documentation.
-- Coordinated training schedules and administrative activities.
-- Prepared reports and maintained communication with the head office. </p>
+        <!-- Skills Section -->
+        <section id="skills" aria-labelledby="skills-title">
+
+            <h2 id="skills-title">Technical Skills</h2>
+
+            <div>
+                <h3>Frontend Development</h3>
+                <p>
+                    HTML5, CSS3, JavaScript, Bootstrap,
+                    Responsive Web Design
+                </p>
+            </div>
+
+            <div>
+                <h3>Backend Development</h3>
+                <p>
+                    Python, Django, Django REST Framework
+                </p>
+            </div>
+
+            <div>
+                <h3>Database</h3>
+                <p>MySQL</p>
+            </div>
+
+            <div>
+                <h3>Development Tools</h3>
+                <p>Git, GitHub, VS Code</p>
+            </div>
+
         </section>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Email:
+        <!-- Projects Section -->
+        <section id="projects" aria-labelledby="projects-title">
+
+            <h2 id="projects-title">Featured Project</h2>
+
+            <article>
+
+                <h3>
+                    CSC Computer Education Vaniyambadi
+                </h3>
+
+                <h4>
+                    Dynamic Website & Custom Admin Dashboard
+                </h4>
+
+                <p>
+                    A Django-based web application featuring
+                    public website pages and a custom administrative
+                    dashboard for managing website content and
+                    student enquiries.
+                </p>
+
+                <h4>Key Features</h4>
+
+                <ul>
+                    <li>
+                        Responsive public website pages including
+                        Home, About, Courses, Gallery, Contact
+                        and Enquiry.
+                    </li>
+
+                    <li>
+                        Custom admin dashboard with login
+                        and administrative access.
+                    </li>
+
+                    <li>
+                        Course and Gallery management with
+                        CRUD operations.
+                    </li>
+
+                    <li>
+                        Enquiry management with search,
+                        date filtering and status tracking.
+                    </li>
+
+                    <li>
+                        Excel export and enquiry statistics
+                        visualization.
+                    </li>
+
+                    <li>
+                        Institute Details and Social Links
+                        management.
+                    </li>
+
+                    <li>
+                        REST API development using
+                        Django REST Framework.
+                    </li>
+                </ul>
+
+                <h4>Technologies Used</h4>
+
+                <p>
+                    Python, Django, Django REST Framework,
+                    MySQL, HTML5, CSS3, JavaScript,
+                    Bootstrap, Git and GitHub.
+                </p>
+
+                <a
+                    href="https://github.com/Keerthiga-Mohan/CSC_Computer_Education_Vaniyambadi_Website"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
+
+                <p>
+                    <small>
+                        Public project details and screenshots
+                        will be shared subject to institute permission.
+                    </small>
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" aria-labelledby="education-title">
+
+            <h2 id="education-title">Education</h2>
+
+            <article>
+                <h3>
+                    Master of Science – Computer Science
+                </h3>
+                <p>Academic Score: 91%</p>
+            </article>
+
+            <article>
+                <h3>
+                    Bachelor of Science – Computer Science
+                </h3>
+                <p>Academic Score: 86%</p>
+            </article>
+
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" aria-labelledby="experience-title">
+
+            <h2 id="experience-title">Professional Experience</h2>
+
+            <article>
+
+                <h3>Full Stack Developer</h3>
+
+                <h4>CSC Computer Education</h4>
+
+                <p>
+                    24 August 2022 – 31 May 2026
+                </p>
+
+                <p>
+                    Professional experience in the IT and computer
+                    education environment, with practical exposure
+                    to programming, web technologies and software
+                    development.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" aria-labelledby="contact-title">
+
+            <h2 id="contact-title">Let's Connect</h2>
+
+            <p>
+                I am interested in opportunities related to
+                Full Stack Development, Python Development
+                and Web Development.
+            </p>
+
+            <p>
+                Email:
                 <a href="mailto:keerthigamohan28@gmail.com">
                     keerthigamohan28@gmail.com
                 </a>
             </p>
+
             <p>
-                <a href="https://github.com/Keerthiga-Mohan" target="_blank">GitHub</a>
+                <a
+                    href="https://github.com/Keerthiga-Mohan"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
             </p>
+
             <p>
-                <a href="https://www.linkedin.com/in/keerthiga-m-963985230/" target="_blank">LinkedIn</a>
+                <a
+                    href="https://www.linkedin.com/in/keerthiga-m-963985230/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn
+                </a>
             </p>
+
         </section>
+
     </main>
 
-   <footer>
-    <p>© <span id="current-year"></span> Keerthiga M. All Rights Reserved.</p>
-</footer>
-<script src="script.js"></script>
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Keerthiga M. All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
